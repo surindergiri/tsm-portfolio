@@ -63,8 +63,8 @@ function App() {
           <div>
             <h4 className="font-poppins font-normal mb-4 text-blue-300">Contact</h4>
             <ul className="space-y-2 text-sm text-gray-300">
-              <li>support@thescopematters.com</li>
-              <li>+1 (555) 123-4567</li>
+              <li>info@scopematters.com</li>
+              <li>+91 62841-16831</li>
             </ul>
           </div>
         </div>

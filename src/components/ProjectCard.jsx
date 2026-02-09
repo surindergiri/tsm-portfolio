@@ -1,5 +1,6 @@
 import React from 'react';
 import { ExternalLink, Github, ArrowRight } from 'lucide-react';
+import tsmLogo from '../assets/TSM-Logo.png';
 
 import { motion } from 'framer-motion';
 
@@ -21,6 +22,9 @@ const ProjectCard = ({ title, description, link, tags, index }) => {
             }}
             className="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-200 overflow-hidden border border-gray-100 flex flex-col h-full group"
         >
+            <div className="bg-[#072042] px-6 py-4 flex items-center border-b border-gray-800">
+                <img src={tsmLogo} alt="TSM" className="h-8 w-auto opacity-90" />
+            </div>
             <div className="p-6 flex-1 flex flex-col">
                 <div className="flex flex-wrap gap-2 mb-4">
                     {tags.map((tag, index) => (
