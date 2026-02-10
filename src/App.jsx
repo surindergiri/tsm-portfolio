@@ -19,10 +19,10 @@ function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-gray-50 font-sans text-text">
+    <div className="min-h-screen flex flex-col bg-white font-sans text-text">
       <Navbar />
 
-      <main>
+      <main className="flex-grow">
 
 
         <section id="projects" className="py-20 bg-white">
